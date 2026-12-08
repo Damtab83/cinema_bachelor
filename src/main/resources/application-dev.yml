@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: cinema
+  datasource:
+    url: jdbc:mariadb://localhost:3307/grand-cinema
+    username: root
+    password: supermotdepasse
