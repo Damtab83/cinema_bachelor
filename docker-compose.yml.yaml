@@ -1,0 +1,19 @@
+services:
+  bdd:
+    image: mariadb:12.2.2
+    container_name: grand_cinema_bdd
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: motdepasse
+      MARIADB_DATABASE: grand_cinema
+#      SMTP_HOST: smtp.gmail.com
+#      SMTP_PORT: 587
+#      SMTP_USERNAME: ${SMTP_USERNAME}
+#      SMTP_PASSWORD: ${SMTP_PASSWORD}
+#      ALERT_EMAILS: ${ALERT_EMAILS}
+    ports:
+      - "3307:3306"
+    volumes:
+      - mariadb_data:/var/lib/mysql
+volumes:
+  mariadb_data:
