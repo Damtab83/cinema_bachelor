@@ -2,6 +2,11 @@ spring:
   application:
     name: cinema
   datasource:
-    url: jdbc:mariadb://localhost:3307/grand-cinema
-    username: root
-    password: supermotdepasse
+    url: jdbc:mariadb://localhost:3307/grand_cinema
+    username: cinema_user
+    password: cinema_password
+    driver-class-name: org.mariadb.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true

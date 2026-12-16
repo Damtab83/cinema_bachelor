@@ -5,6 +5,7 @@ spring:
     url: jdbc:mariadb://localhost:3307/grand-cinema
     username: root
     password: supermotdepasse
+    driver-class-name: org.mariadb.jdbc.Driver
   jpa:
     hibernate:
       ddl-auto: create-drop

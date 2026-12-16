@@ -3,9 +3,12 @@ services:
     image: mariadb:12.2.2
     container_name: grand_cinema_bdd
     restart: unless-stopped
+
     environment:
-      MARIADB_ROOT_PASSWORD: motdepasse
+      MARIADB_ROOT_PASSWORD: cinema_password
       MARIADB_DATABASE: grand_cinema
+      MARIADB_USER: cinema_user
+      MARIADB_PASSWORD: cinema_password
 #      SMTP_HOST: smtp.gmail.com
 #      SMTP_PORT: 587
 #      SMTP_USERNAME: ${SMTP_USERNAME}
@@ -14,6 +17,6 @@ services:
     ports:
       - "3307:3306"
     volumes:
-      - mariadb_data:/var/lib/mysql
+      - cinema_data:/var/lib/mysql
 volumes:
-  mariadb_data:
+  cinema_data:
