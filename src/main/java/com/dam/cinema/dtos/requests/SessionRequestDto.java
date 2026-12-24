@@ -6,7 +6,7 @@ import java.time.LocalDateTime;
 import java.time.LocalTime;
 
 public record SessionRequestDto(
-        LocalTime sessionDuration,
+        String sessionDuration,
         LocalDateTime sessionDate
 ) {
 }

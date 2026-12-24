@@ -5,7 +5,7 @@ import java.time.LocalTime;
 
 public record SessionResponseDto(
         Long sessionId,
-        LocalTime sessionDuration,
+        String sessionDuration,
         LocalDateTime sessionDate,
         FilmResponseDto filmId
 ) {

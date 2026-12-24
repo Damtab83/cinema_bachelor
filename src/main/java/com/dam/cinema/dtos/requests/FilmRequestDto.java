@@ -5,6 +5,6 @@ import java.time.LocalTime;
 public record FilmRequestDto(
         String name,
         String synopsis,
-        LocalTime duration
+        String duration
 ) {
 }

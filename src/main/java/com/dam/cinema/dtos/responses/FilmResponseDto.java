@@ -6,6 +6,6 @@ public record FilmResponseDto(
         Long filmId,
         String name,
         String synopsis,
-        LocalTime duration
+        String duration
 ) {
 }

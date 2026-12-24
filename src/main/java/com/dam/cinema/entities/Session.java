@@ -15,7 +15,7 @@ public class Session {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long sessionId;
-    private LocalTime sessionDuration;
+    private String sessionDuration;
     private LocalDateTime sessionDate;
 
     @OneToOne
