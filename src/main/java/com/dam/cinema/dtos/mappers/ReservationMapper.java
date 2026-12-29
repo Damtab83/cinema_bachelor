@@ -11,7 +11,8 @@ public class ReservationMapper {
     public Reservation toEntity (ReservationRequestDto dto) {
         Reservation reservation = new Reservation();
         reservation.setUserCustomId(dto.userCustomId());
-        reservation.setReservedPlace(dto.placeId());
+        reservation.setNumberPlace(dto.numberPlace());
+        reservation.setSession(dto.sessionId());
         return reservation;
     }
 
@@ -19,8 +20,8 @@ public class ReservationMapper {
         return new ReservationResponseDto(
                 reservation.getReservationId(),
                 reservation.getUserCustomId().getUserCustomId(),
-                reservation.getReservedPlace().getReservedPlace(),
-                reservation.getReservedPlace().getVacantPlace()
+                reservation.getNumberPlace(),
+                reservation.getSession().getSessionId()
         );
     }
 }

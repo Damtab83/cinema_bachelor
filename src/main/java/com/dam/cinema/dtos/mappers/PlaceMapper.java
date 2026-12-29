@@ -10,16 +10,14 @@ public class PlaceMapper {
 
     public Place toEntity(PlaceRequestDto dto) {
         Place place = new Place();
-        place.setReservedPlace(dto.reservedPlace());
-        place.setVacantPlace(dto.vacantPlace());
+        place.setNumber(dto.number());
         return place;
     }
 
     public PlaceResponseDto toResponseDto(Place place) {
         return  new PlaceResponseDto(
                 place.getPlaceId(),
-                place.getReservedPlace(),
-                place.getVacantPlace()
+                place.getNumber()
         );
     }
 }

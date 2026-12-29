@@ -6,6 +6,7 @@ import lombok.Setter;
 
 import java.time.LocalDateTime;
 import java.time.LocalTime;
+import java.util.List;
 
 @Entity
 @Getter
@@ -15,8 +16,12 @@ public class Session {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long sessionId;
-    private String sessionDuration;
     private LocalDateTime sessionDate;
+
+    private int totalPlaces;
+
+    @OneToMany(mappedBy = "seance")
+    private List<Reservation> reservations;
 
     @OneToOne
     @JoinColumn(name = "filmId")

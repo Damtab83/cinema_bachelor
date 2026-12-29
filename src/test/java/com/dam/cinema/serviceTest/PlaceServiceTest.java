@@ -30,6 +30,5 @@ public class PlaceServiceTest {
     public void initializePlace() {
         placeTest1 = new Place();
         placeTest1.setPlaceId(10L);
-        placeTest1.setReservedPlace(6);
     }
 }

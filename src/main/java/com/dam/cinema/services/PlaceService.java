@@ -67,8 +67,7 @@ public class PlaceService {
                 .orElseThrow(()->
                         new ResourceNotFoundException("L'élément a modifié n'existe pas"));
         Place updatedPlace = placeMapper.toEntity(dto);
-        existedPlace.setReservedPlace(updatedPlace.getReservedPlace());
-        existedPlace.setVacantPlace(updatedPlace.getVacantPlace());
+        existedPlace.setNumber(updatedPlace.getNumber());
 
         Place savedPlace = placeRepository.save(existedPlace);
         log.info("Place modifiée");

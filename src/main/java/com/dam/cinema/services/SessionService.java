@@ -67,7 +67,8 @@ public class SessionService {
                 .orElseThrow(()-> new ResourceNotFoundException("L'élément a modifié n'existe pas"));
         Session updatedSession = sessionMapper.toEntity(dto);
         existedSession.setSessionDate(updatedSession.getSessionDate());
-        existedSession.setSessionDuration(updatedSession.getSessionDuration());
+        existedSession.setTotalPlaces(updatedSession.getTotalPlaces());
+        existedSession.setReservations(updatedSession.getReservations());
         existedSession.setFilmId(updatedSession.getFilmId());
 
         Session savedSession = sessionRepository.save(existedSession);
