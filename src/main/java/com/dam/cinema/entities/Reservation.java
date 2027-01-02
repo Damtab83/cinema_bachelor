@@ -17,8 +17,11 @@ public class Reservation {
     @JoinColumn(name = "userCustomId")
     private UserCustom userCustomId;
 
-    @OneToOne
-    @JoinColumn(name = "placeId")
-    private Place reservedPlace;
+
+    private int numberPlace;
+
+    @ManyToOne
+    @JoinColumn(name = "sessionId")
+    private Session session;
 
 }

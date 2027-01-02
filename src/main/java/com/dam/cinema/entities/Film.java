@@ -19,5 +19,5 @@ public class Film {
     private Long filmId;
     private String name;
     private String synopsis;
-    private LocalTime duration;
+    private String duration;
 }

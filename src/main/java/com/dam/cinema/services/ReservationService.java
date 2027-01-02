@@ -67,8 +67,9 @@ public class ReservationService {
                 .orElseThrow(()->
                         new ResourceNotFoundException("L'élément a modifié n'existe pas"));
         Reservation updatedReservation = reservationMapper.toEntity(dto);
-        existedReservation.setReservedPlace(updatedReservation.getReservedPlace());
+        existedReservation.setNumberPlace(updatedReservation.getNumberPlace());
         existedReservation.setUserCustomId(updatedReservation.getUserCustomId());
+        existedReservation.setSession(updatedReservation.getSession());
 
         Reservation savedReservation = reservationRepository.save(existedReservation);
         log.info("Reservation modifiée");

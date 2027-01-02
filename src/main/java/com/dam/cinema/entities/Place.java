@@ -16,6 +16,5 @@ public class Place {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long placeId;
 
-    private int reservedPlace;
-    private int vacantPlace;
+    private int number;
 }
