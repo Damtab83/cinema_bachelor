@@ -5,7 +5,7 @@ import lombok.Getter;
 import lombok.Setter;
 
 import java.time.LocalDateTime;
-import java.time.LocalTime;
+import java.util.ArrayList;
 import java.util.List;
 
 @Entity
@@ -20,8 +20,8 @@ public class Session {
 
     private int totalPlaces;
 
-    @OneToMany(mappedBy = "seance")
-    private List<Reservation> reservations;
+    @OneToMany(mappedBy = "seance", cascade = CascadeType.ALL, orphanRemoval = true)
+    private List<Reservation> reservations = new ArrayList<>();
 
     @OneToOne
     @JoinColumn(name = "filmId")
